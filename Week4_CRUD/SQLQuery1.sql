@@ -1,0 +1,10 @@
+﻿CREATE DATABASE CanteenTestDb;
+GO
+USE CanteenTestDb;
+GO
+CREATE TABLE Orders (
+    OrderId INT IDENTITY PRIMARY KEY,
+    CustomerName NVARCHAR(100) NOT NULL,
+    Item NVARCHAR(50) NOT NULL,
+    Quantity INT NOT NULL CHECK (Quantity BETWEEN 1 AND 10)
+);
