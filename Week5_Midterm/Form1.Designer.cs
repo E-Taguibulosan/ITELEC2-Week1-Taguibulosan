@@ -62,7 +62,7 @@
             lblQuantity.AutoSize = true;
             lblQuantity.Location = new Point(520, 20);
             lblQuantity.Name = "lblQuantity";
-            lblQuantity.Text = "Quantity (1-10)";
+            lblQuantity.Text = "txtQuantity (1-10)";
             //
             // txtQuantity
             //
